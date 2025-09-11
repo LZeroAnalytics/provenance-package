@@ -19,7 +19,7 @@ Specifically, this [package][package-reference] will:
 3. Run the package with default configurations from the command line:
    
    ```bash
-   kurtosis run --enclave my-testnet github.com/LZeroAnalytics/provenance-package
+   kurtosis run --enclave my-testnet github.com/0xBloctopus/provenance-package
    ```
 
 This command will spin up one Provenance node, launch a block explorer, and set up a faucet service.
@@ -29,7 +29,7 @@ This command will spin up one Provenance node, launch a block explorer, and set 
 You can customize the package by providing your own configuration file:
 
 ```bash
-kurtosis run --enclave my-testnet github.com/LZeroAnalytics/provenance-package --args-file my-config.yaml
+kurtosis run --enclave my-testnet github.com/0xBloctopus/provenance-package --args-file my-config.yaml
 ```
 
 Example configuration file:
